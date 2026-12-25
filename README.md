@@ -1,4 +1,4 @@
-![HR Analytics Dashboard Banner](screenshot/HR_Analytics_Dashboard_Banner.png)
+![HR Analytics Dashboard Banner](screenshot/HR Analytics Dashboard Banner.png)
 
 # HR Analytics Dashboard – Employee Attrition Analysis | Excel
 
