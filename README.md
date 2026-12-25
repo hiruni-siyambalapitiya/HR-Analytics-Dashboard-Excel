@@ -1,4 +1,4 @@
-![HR Analytics Dashboard Banner](screenshot/HR Analytics Dashboard Banner.png)
+
 
 # HR Analytics Dashboard – Employee Attrition Analysis | Excel
 
@@ -7,14 +7,6 @@ An end-to-end **HR Analytics project built entirely in Microsoft Excel**, focuse
 This project analyses a dataset of **1,470 employees and 35 attributes**, transforming raw HR data into meaningful business insights through data cleaning, validation, feature engineering, Pivot Tables, financial analysis, and an interactive Excel dashboard.
 
 The goal is to help HR management understand employee turnover patterns and identify areas where retention strategies may be needed.
-
----
-
-## 📊 Dashboard Preview
-
-![HR Analytics Dashboard](images/hr-dashboard-preview.png)
-
-*Add your actual dashboard screenshot to the `images` folder and update the image path if necessary.*
 
 ---
 
