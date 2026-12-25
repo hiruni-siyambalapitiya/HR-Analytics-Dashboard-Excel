@@ -1,6 +1,6 @@
 <p align="center">
-  <img src="./screenshot/banner.png"
-       alt="HR Analytics Dashboard - Employee Attrition Analysis"
+  <img src="screenshot/HR%20_Analytics%20_Dashboard_%20Banner.png"
+       alt="HR Analytics Dashboard Banner"
        width="100%" />
 </p>
 
