@@ -1,4 +1,6 @@
-![HR Analytics Dashboard Banner](screenshot/HR_Analytics_Dashboard_Banner.png)
+<p align="center">
+  <img src="screenshot/HR_Analytics_Dashboard_Banner.png" alt="HR Analytics Dashboard - Employee Attrition Analysis" width="100%" />
+</p>
 
 # HR Analytics Dashboard – Employee Attrition Analysis | Excel
 
